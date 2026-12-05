@@ -1,0 +1,26 @@
+{
+  "display_name": "Python 3.15.1, unittest-hypothesis 6.170.28",
+  "language": [
+    "Python",
+    "3.15.1"
+  ],
+  "test_framework": [
+    "unittest-hypothesis",
+    "6.170.28"
+  ],
+  "image_name": "ghcr.io/cyber-dojo-languages/python_hypothesis_unittest:5954734",
+  "visible_filenames": [
+    "test_hiker.py",
+    "hiker.py",
+    "cyber-dojo.sh"
+  ],
+  "rag_lambda": "red_amber_green.rb",
+  "filename_extension": [
+    ".py"
+  ],
+  "tab_size": 4,
+  "progress_regexs": [
+    "FAILED \\(failures=\\d+\\)",
+    "OK"
+  ]
+}

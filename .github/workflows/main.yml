@@ -1,0 +1,14 @@
+name: Main
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  red-amber-green:
+    uses: cyber-dojo-start-points/shared-scripts/.github/workflows/red-amber-green.yml@main
+    permissions:
+      contents: read
+      # The called workflow opens an issue when a propagated commit fails.
+      issues: write

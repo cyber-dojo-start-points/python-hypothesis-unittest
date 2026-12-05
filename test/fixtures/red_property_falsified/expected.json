@@ -1,0 +1,11 @@
+{
+  "match_counts": {
+    "^Ran 1 test in ": 1,
+    "^FAILED \\(failures=1\\)$": 1,
+    "^AssertionError: 42 != 54$": 1,
+    "^Failing test case: test_answer_reads_back_as_42_in_every_base\\($": 1,
+    "^    base=2,": 1,
+    "^OK$": 0,
+    "^TOTAL ": 0
+  }
+}
